@@ -85,6 +85,9 @@ Guest Collections are subject to the following restrictions:
 - User-level Collections can be created anywhere within the user’s work directory.
 - Group-level Collections can only be created by the faculty owner, 
 within the default directory of the group storage. 
+- By default Collections are read-only.  If you need write access for others for
+a specific directory, you'll need to ask to have it enabled for write access.
+We do not allow annoymous write access.
 
 #### Globus Collections Authorized Directories
 
